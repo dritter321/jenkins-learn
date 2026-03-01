@@ -15,7 +15,7 @@ pipeline {
   stages {
     stage('Checkout (optional)') {
       steps {
-        echo "No SCM configured yet. Next step: connect a Git repo. (WORKING ON IT)"
+        echo "Remote SCM configured already. Next step: connect a Git repo."
       }
     }
 
